@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">RentZy</string>
+
+    <string name="judul_form">Sewa Mobil</string>
+    <string name="subjudul_form">Rental Easy, sewa mobil jadi mudah</string>
+    <string name="logo_desc">Logo RentZy</string>
+    <string name="sapaan">Selamat datang di RentZy!</string>
+    <string name="label_penyewa">Data Penyewa</string>
+    <string name="hint_nama">Nama lengkap (sesuai KTP)</string>
+    <string name="hint_hp">Nomor HP (contoh: 081234567890)</string>
+    <string name="label_mobil">Pilih Mobil</string>
+    <string name="mobil_agya">Toyota Agya (Rp 300.000/hari)</string>
+    <string name="mobil_avanza">Toyota Avanza (Rp 400.000/hari)</string>
+    <string name="mobil_innova">Toyota Innova (Rp 600.000/hari)</string>
+    <string name="label_hari">Lama Sewa (hari)</string>
+    <string name="kurang">−</string>
+    <string name="tambah">+</string>
+    <string name="label_tambahan">Layanan Tambahan</string>
+    <string name="tambahan_sopir">Dengan sopir (+Rp 150.000/hari)</string>
+    <string name="tambahan_bbm">BBM penuh (+Rp 250.000)</string>
+    <string name="sopir">Dengan sopir</string>
+    <string name="bbm">BBM penuh</string>
+    <string name="tanpa_tambahan">Tidak ada (lepas kunci)</string>
+    <string name="label_pengambilan">Cara Pengambilan Mobil</string>
+    <string-array name="metode_pengambilan">
+        <item>Ambil sendiri di kantor rental</item>
+        <item>Diantar ke alamat (+Rp 100.000)</item>
+    </string-array>
+    <string name="label_tanggal">Tanggal Mulai Sewa</string>
+    <string name="pilih_tanggal">Pilih Tanggal</string>
+    <string name="tanggal_belum">Belum dipilih</string>
+    <string name="tanggal_selesai_belum">Tanggal selesai: -</string>
+    <string name="tanggal_selesai">Tanggal selesai: %1$s</string>
+    <string name="estimasi_total">Estimasi total: %1$s</string>
+    <string name="lihat_ringkasan">Lihat Ringkasan Booking</string>
+    <string name="error_nama">Nama wajib diisi</string>
+    <string name="error_hp">Nomor HP minimal 10 digit</string>
+    <string name="error_tanggal">Silakan pilih tanggal mulai sewa dulu</string>
+    <string name="hari_min">Lama sewa minimal 1 hari</string>
+    <string name="hari_max">Lama sewa maksimal 14 hari</string>
+    <string name="pesan_berhasil">Booking %1$s berhasil dibuat</string>
+    <string name="pesan_dibatalkan">Silakan ubah booking Anda</string>
+    <string name="lihat_rekap">Lihat Rekap</string>
+
+    <string name="menu_rekap">Rekap Penyewa</string>
+    <string name="menu_reset">Reset Form</string>
+    <string name="menu_tentang">Tentang Aplikasi</string>
+    <string name="reset_judul">Reset form?</string>
+    <string name="reset_pesan">Semua isian akan dikosongkan.</string>
+    <string name="tentang_judul">Tentang RentZy</string>
+    <string name="tentang_pesan">RentZy (Rental Easy) adalah aplikasi booking sewa mobil.\n\nDibuat oleh: Mailani Sukma Siregar \nNIM : 220401020007 \nTugas 1 Pemrograman Android</string>
+    <string name="ya">Ya</string>
+    <string name="batal">Batal</string>
+    <string name="ok">OK</string>
+
+    <string name="judul_ringkasan">Ringkasan Booking</string>
+    <string name="periksa_pesanan">Periksa kembali booking Anda</string>
+    <string name="format_ringkasan">Nama: %1$s\nNo. HP: %2$s\nMobil: %3$s\nLama sewa: %4$d hari\nTambahan: %5$s\nPengambilan: %6$s\nMulai: %7$s\nSelesai: %8$s</string>
+    <string name="label_total">Total Bayar</string>
+    <string name="telepon">Telepon</string>
+    <string name="lokasi">Lokasi</string>
+    <string name="bagikan">Bagikan</string>
+    <string name="bagikan_via">Bagikan booking via</string>
+    <string name="konfirmasi">Konfirmasi Booking</string>
+    <string name="konfirmasi_judul">Konfirmasi</string>
+    <string name="konfirmasi_pesan">Kirim booking ini sekarang?</string>
+    <string name="tidak_ada_aplikasi">Tidak ada aplikasi yang bisa membuka ini</string>
+    <string name="teks_bagikan">Booking RentZy\n%1$s\nTotal: %2$s</string>
+
+    <string name="judul_rekap">Rekap Penyewa</string>
+    <string name="ringkasan_rekap">Jumlah penyewa: %1$d\nTotal pendapatan: %2$s</string>
+    <string name="rekap_kosong">Belum ada data penyewa</string>
+    <string name="format_item_rekap">%1$s - %2$s (%3$s)\n%4$s, %5$d hari\n%6$s s/d %7$s\nTotal: %8$s</string>
+    <string name="penyewa_ke">Penyewa ke-%1$d</string>
+    <string name="hapus_rekap">Hapus Semua Rekap</string>
+    <string name="hapus_rekap_judul">Hapus semua rekap?</string>
+    <string name="hapus_rekap_pesan">Semua data penyewa akan dihapus.</string>
+</resources>
